@@ -77,3 +77,13 @@ footer{border-top:3px solid var(--red2);padding:26px;text-align:center;color:#aa
 .card .paw-label{font-size:11px;color:#ffb3b3}
 .card .paw-score{font-size:14px}
 @media(max-width:640px){.paw{width:15px;height:15px}.paw-label{font-size:11px}.game-hero-in .paw-rating{gap:6px;margin-top:7px}}
+
+/* Game page lower info box (About / FAQ / Where to find), styled like homepage business contact panel */
+.game-info-panel{background:linear-gradient(120deg,#1a0507,#151517 55%);border:1px solid #7a1116;border-radius:18px;padding:clamp(26px,4.5vw,44px);margin:42px 0 0;text-align:left}
+.game-info-panel section{margin:0}
+.game-info-panel section+section{margin-top:34px;padding-top:30px;border-top:1px solid rgba(224,26,43,.28)}
+.game-info-panel h2{margin-top:0}
+.game-info-panel p{color:#c6c6cc}
+.game-info-panel h3{margin:20px 0 4px}
+.game-info-panel h3+p{margin-top:0}
+@media(max-width:640px){.game-info-panel{padding:24px 20px}.game-info-panel section+section{margin-top:28px;padding-top:24px}}
