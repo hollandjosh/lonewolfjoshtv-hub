@@ -43,12 +43,12 @@ footer{border-top:3px solid var(--red2);padding:26px;text-align:center;color:#aa
 .brand-banner h1{font-size:clamp(40px,6.5vw,68px)}
 /* Game page cover-art hero */
 .game-hero{position:relative;border-radius:22px;overflow:hidden;border:1px solid #4a2028;box-shadow:0 24px 60px rgba(0,0,0,.55);background:#111}
-.game-hero>img{width:100%;aspect-ratio:16/8.2;object-fit:cover;object-position:center 32%;display:block}
-.game-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 38%,rgba(5,5,8,.92) 92%)}
-.game-hero-in{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:26px 30px}
-.game-hero-in h1{margin:0;font-size:clamp(32px,5.5vw,54px)}
+.game-hero>img{width:100%;aspect-ratio:16/4.1;object-fit:cover;object-position:center 38%;display:block}
+.game-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,8,.82) 0%,rgba(5,5,8,.35) 46%,transparent 72%),linear-gradient(180deg,transparent 30%,rgba(5,5,8,.88) 96%)}
+.game-hero-in{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:18px 26px}
+.game-hero-in h1{margin:0;font-size:clamp(28px,4.2vw,42px);text-shadow:0 3px 16px rgba(0,0,0,.85)}
 .game-hero-in .sub{margin:6px 0 0;color:#e8e8ec;font-weight:700}
-@media(max-width:640px){.brand-banner{min-height:560px;align-items:flex-end}.brand-banner>img.bg{object-position:78% 18%}.brand-banner .banner-in{padding:24px 20px}.brand-banner::after{background:linear-gradient(180deg,transparent 30%,rgba(5,5,8,.9) 78%)}.game-hero>img{aspect-ratio:16/11}.game-hero-in{padding:18px 20px}}
+@media(max-width:640px){.brand-banner{min-height:560px;align-items:flex-end}.brand-banner>img.bg{object-position:78% 18%}.brand-banner .banner-in{padding:24px 20px}.brand-banner::after{background:linear-gradient(180deg,transparent 30%,rgba(5,5,8,.9) 78%)}.game-hero>img{aspect-ratio:16/6.8}.game-hero-in{padding:14px 18px}}
 @media(max-width:640px){.brand-banner h1{font-size:clamp(30px,9.2vw,40px);overflow-wrap:anywhere}.brand-banner .banner-in{max-width:100%;width:100%}.brand-banner .eyebrow{font-size:11px;letter-spacing:.1em}.brand-banner .next{display:block}}
 @media(max-width:640px){.brand-banner h1{font-size:min(36px,8.4vw);white-space:nowrap}}
 
@@ -63,3 +63,17 @@ footer{border-top:3px solid var(--red2);padding:26px;text-align:center;color:#aa
 .clip{background-size:cover;background-position:center;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;text-shadow:0 1px 8px rgba(0,0,0,.9)}
 .clip a{color:#ffb3b3;font-weight:800}
 @media(max-width:640px){.play-badge{width:58px;height:58px;font-size:24px}.clip{min-height:130px}}
+
+/* Josh Wolf Paw Rating (out of 10) */
+.paw-rating{display:flex;align-items:center;gap:8px;margin-top:9px;flex-wrap:wrap}
+.paw-label{font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#ffb3b3;text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.paws{display:inline-flex;gap:2px;align-items:center}
+.paw{width:18px;height:18px;flex:none;background-size:contain;background-repeat:no-repeat;background-position:center;filter:drop-shadow(0 1px 3px rgba(0,0,0,.8))}
+.paw.on{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cg%20fill%3D%27%23e01a2b%27%3E%3Cellipse%20cx%3D%2718%27%20cy%3D%2742%27%20rx%3D%2710%27%20ry%3D%2715%27%20transform%3D%27rotate%28-24%2018%2042%29%27%2F%3E%3Cellipse%20cx%3D%2739%27%20cy%3D%2726%27%20rx%3D%2711%27%20ry%3D%2716%27%20transform%3D%27rotate%28-8%2039%2026%29%27%2F%3E%3Cellipse%20cx%3D%2762%27%20cy%3D%2726%27%20rx%3D%2711%27%20ry%3D%2716%27%20transform%3D%27rotate%288%2062%2026%29%27%2F%3E%3Cellipse%20cx%3D%2783%27%20cy%3D%2742%27%20rx%3D%2710%27%20ry%3D%2715%27%20transform%3D%27rotate%2824%2083%2042%29%27%2F%3E%3Cpath%20d%3D%27M50%2052c15%200%2028%2011%2028%2024%200%2010-9%2016-19%2014-6-1-12-1-18%200-10%202-19-4-19-14%200-13%2013-24%2028-24z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+.paw.off{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cg%20fill%3D%27%235c5c66%27%3E%3Cellipse%20cx%3D%2718%27%20cy%3D%2742%27%20rx%3D%2710%27%20ry%3D%2715%27%20transform%3D%27rotate%28-24%2018%2042%29%27%2F%3E%3Cellipse%20cx%3D%2739%27%20cy%3D%2726%27%20rx%3D%2711%27%20ry%3D%2716%27%20transform%3D%27rotate%28-8%2039%2026%29%27%2F%3E%3Cellipse%20cx%3D%2762%27%20cy%3D%2726%27%20rx%3D%2711%27%20ry%3D%2716%27%20transform%3D%27rotate%288%2062%2026%29%27%2F%3E%3Cellipse%20cx%3D%2783%27%20cy%3D%2742%27%20rx%3D%2710%27%20ry%3D%2715%27%20transform%3D%27rotate%2824%2083%2042%29%27%2F%3E%3Cpath%20d%3D%27M50%2052c15%200%2028%2011%2028%2024%200%2010-9%2016-19%2014-6-1-12-1-18%200-10%202-19-4-19-14%200-13%2013-24%2028-24z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");opacity:.8}
+.paw-score{font-weight:900;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.card .paw-rating{margin:9px 0 4px;gap:6px}
+.card .paw{width:14px;height:14px}
+.card .paw-label{font-size:11px;color:#ffb3b3}
+.card .paw-score{font-size:14px}
+@media(max-width:640px){.paw{width:15px;height:15px}.paw-label{font-size:11px}.game-hero-in .paw-rating{gap:6px;margin-top:7px}}
