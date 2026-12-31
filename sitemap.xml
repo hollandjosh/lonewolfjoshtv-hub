@@ -1,18 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.lonewolfjosh.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.lonewolfjosh.com/privacy.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.lonewolfjosh.com/terms.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
+<url><loc>https://www.lonewolfjosh.com/</loc></url>
+<url><loc>https://www.lonewolfjosh.com/schedule/</loc></url>
+<url><loc>https://www.lonewolfjosh.com/games/</loc></url>
+<url><loc>https://www.lonewolfjosh.com/games/palworld/</loc></url>
+<url><loc>https://www.lonewolfjosh.com/games/handymen-together/</loc></url>
+<url><loc>https://www.lonewolfjosh.com/games/wow-forever/</loc></url>
+<url><loc>https://www.lonewolfjosh.com/games/north-pole-workshop/</loc></url>
+<url><loc>https://www.lonewolfjosh.com/games/tree-mendous/</loc></url>
+<url><loc>https://www.lonewolfjosh.com/privacy.html</loc></url>
+<url><loc>https://www.lonewolfjosh.com/terms.html</loc></url>
 </urlset>
